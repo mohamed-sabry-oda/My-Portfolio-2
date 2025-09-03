@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Sabry Oda - Web Developer (.NET / Full Stack)</title>
+    <meta name="description" content="Professional portfolio of Mohamed Sabry Oda, a .NET Full Stack Developer specializing in building fast, secure, and scalable web applications">
+    <meta name="keywords" content=".NET developer, full stack developer, ASP.NET Core, C#, SQL Server, web development">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#1e40af",
+                        accent: "#3b82f6",
+                        dark: "#1f2937",
+                        light: "#f8fafc"
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .skill-bar {
+            transition: width 1s ease-in-out;
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="text-xl font-bold text-primary">Mohamed Sabry</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-primary transition-colors">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-primary transition-colors">Projects</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 bg-gradient-to-r from-blue-50 to-indigo-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Mohamed Sabry Oda</h1>
+                <h2 class="text-xl md:text-2xl text-primary font-semibold mb-6">Web Developer (.NET / Full Stack)</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
+                    I help individuals and companies build fast, secure, and scalable web applications using modern .NET technologies.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#projects" class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-secondary transition-colors">
+                        View My Projects
+                    </a>
+                    <a href="#contact" class="border-2 border-primary text-primary px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">About Me</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        My name is Mohamed Sabry Oda, and I am a passionate .NET developer specializing in full-stack web application development. I have solid experience in building scalable, secure, and user-friendly applications using ASP.NET Core, C#, and SQL Server, along with strong knowledge of front-end technologies like HTML, CSS, and JavaScript.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        I always strive to write clean, maintainable code and focus on delivering solutions that bring real value to clients. With a continuous learning mindset, I keep improving my skills and staying up to date with the latest technologies in software development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Skills</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Frontend Skills -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold text-primary mb-4">Frontend</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-700">HTML</li>
+                        <li class="text-gray-700">CSS</li>
+                        <li class="text-gray-700">JavaScript</li>
+                    </ul>
+                </div>
+                
+                <!-- Backend Skills -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold text-primary mb-4">Backend</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-700">C#</li>
+                        <li class="text-gray-700">ASP.NET Core</li>
+                    </ul>
+                </div>
+                
+                <!-- Database Skills -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold text-primary mb-4">Database</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-700">SQL Server</li>
+                        <li class="text-gray-700">Entity Framework</li>
+                    </ul>
+                </div>
+                
+                <!-- Other Skills -->
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-semibold text-primary mb-4">Other</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-700">Git, GitHub</li>
+                        <li class="text-gray-700">REST APIs</li>
+                        <li class="text-gray-700">OOP</li>
+                        <li class="text-gray-700">Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card bg-white p-6 rounded-lg shadow-lg">
+                    <div class="bg-gray-200 rounded-lg h-48 mb-4 flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Educational Platform</h3>
+                    <p class="text-gray-600 mb-4">A comprehensive learning management system built with modern web technologies</p>
+                    <div class="flex items-center">
+                        <span class="bg-blue-100 text-primary text-sm px-3 py-1 rounded-full">In Progress</span>
+                    </div>
+                </div>
+                
+                <!-- Placeholder for future projects -->
+                <div class="project-card bg-white p-6 rounded-lg shadow-lg">
+                    <div class="bg-gray-200 rounded-lg h-48 mb-4 flex items-center justify-center">
+                        <i class="fas fa-code text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Coming Soon</h3>
+                    <p class="text-gray-600">New project under development</p>
+                </div>
+                
+                <div class="project-card bg-white p-6 rounded-lg shadow-lg">
+                    <div class="bg-gray-200 rounded-lg h-48 mb-4 flex items-center justify-center">
+                        <i class="fas fa-mobile-alt text-4xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-2">Coming Soon</h3>
+                    <p class="text-gray-600">New project under development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-globe text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Web Development with ASP.NET Core</h3>
+                    <p class="text-gray-600">Custom web applications built with modern .NET technologies</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-layer-group text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Full-Stack Development</h3>
+                    <p class="text-gray-600">Complete solutions from frontend to backend development</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-tools text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-primary mb-3">Maintenance & Performance</h3>
+                    <p class="text-gray-600">Optimization and maintenance of existing applications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Certificates</h2>
+            <div class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-lg">
+                <div class="flex items-center justify-center">
+                    <i class="fas fa-certificate text-3xl text-primary mr-4"></i>
+                    <h3 class="text-xl font-semibold text-primary">DEPI Trainee</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Get In Touch</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-2xl mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold">Email</h3>
+                                <p>mohamedsabryoda@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-2xl mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold">Phone</h3>
+                                <p>01010622033</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fab fa-linkedin text-2xl mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold">LinkedIn</h3>
+                                <p>linkedin.com/in/mohamed-sabry-2a19b1274</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fab fa-github text-2xl mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold">GitHub</h3>
+                                <p>github.com/mohamed-sabry-oda</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg text-gray-800">
+                        <h3 class="text-xl font-semibold mb-4">Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="mb-4">
+                                <input type="text" placeholder="Your Name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                            </div>
+                            <div class="mb-4">
+                                <input type="email" placeholder="Your Email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                            </div>
+                            <div class="mb-4">
+                                <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-primary text-white py-2 rounded-lg hover:bg-secondary transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Mohamed Sabry Oda. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="mailto:mohamedsabryoda@gmail.com" class="text-gray-400 hover:text-white transition-colors">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/mohamed-sabry-2a19b1274/" class="text-gray-400 hover:text-white transition-colors">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com/mohamed-sabry-oda" class="text-gray-400 hover:text-white transition-colors">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.querySelector('.md\\:hidden + div');
+        
+        menuToggle.addEventListener('click', () => {
+            const isExpanded = mobileMenu.classList.contains('hidden');
+            if (isExpanded) {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('absolute', 'top-16', 'left-0', 'w-full', 'bg-white', 'shadow-lg', 'p-4');
+            } else {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('absolute', 'top-16', 'left-0', 'w-full', 'bg-white', 'shadow-lg', 'p-4');
+            }
+        });
+
+        // Contact form handling
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            contactForm.reset();
+        });
+
+        // Animate skill bars on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.width = entry.target.getAttribute('data-width');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-bar').forEach(bar => {
+            observer.observe(bar);
+        });
+    </script>
+</body>
+</html>
